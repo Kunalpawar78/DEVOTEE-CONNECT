@@ -1,0 +1,6 @@
+@MahakalLoggingService_HostAddress = http://localhost:5106
+
+GET {{MahakalLoggingService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

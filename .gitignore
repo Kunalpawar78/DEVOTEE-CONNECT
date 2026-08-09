@@ -1,0 +1,33 @@
+# Java / Maven
+target/
+!**/src/main/**/target/
+!**/src/test/**/target/
+*.class
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE
+.classpath
+.project
+.settings/
+.factorypath
+.idea/
+*.iml
+.vscode/
+.metadata/
+
+# .NET
+bin/
+obj/
+*.db
+*.db-shm
+*.db-wal
+logs/
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS
+.DS_Store
+Thumbs.db
